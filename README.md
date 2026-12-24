@@ -1,5 +1,5 @@
 # Hi, I’m Kasbadji Mohamed Halim  
-### Computer Science Student | Full-Stack Developer
+### Computer Science Student | Full-Stack Developer Web • Mobile • Desktop
 
 ---
 
